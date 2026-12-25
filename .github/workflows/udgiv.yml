@@ -1,9 +1,8 @@
-# Lægger pakken klar på npm, når der sendes et versionsmærke som v1.0.0.
-# Den bliver først udgivet, når en ejer godkender den på npmjs.com med
-# totrinssikring (Staged Packages). Første gang bruges en nøgle, der kun må
-# lægge klar (NPM_TOKEN). Når nøglen er slettet, bruger GitHub i stedet
-# trusted publishing uden nøgle. Prøverne skal bestå, og mærket skal passe
-# med versionen i package.json, før noget sendes op.
+# Udgiver pakken på npm, når der sendes et versionsmærke som v1.0.1.
+# Der bruges ingen nøgle: npm stoler på netop denne fil i netop dette arkiv
+# (trusted publishing), og pakken får npm's oprindelsesbevis. Prøverne skal
+# bestå, og mærket skal passe med versionen i package.json, før noget
+# sendes op.
 name: Udgiv på npm
 
 on:
@@ -27,7 +26,7 @@ jobs:
         with:
           node-version: "24"
           registry-url: "https://registry.npmjs.org"
-      - name: Nyeste npm (staged publishing kræver 11.15 eller nyere)
+      - name: Nyeste npm
         run: npm install -g npm@latest
       - name: Mærket skal passe med versionen
         run: |
@@ -39,7 +38,5 @@ jobs:
           python3 proeve/server.py 8090 &
           sleep 1
           npm test
-      - name: Læg klar på npm
-        run: npm stage publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - name: Udgiv
+        run: npm publish --access public

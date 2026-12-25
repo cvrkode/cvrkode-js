@@ -106,6 +106,11 @@ npm install
 npm test
 ```
 
+## Ændringer
+
+- **1.0.1** — Udgives nu direkte fra GitHub med npm's oprindelsesbevis, så I kan se, at pakken er bygget fra koden i [cvrkode/cvrkode-js](https://github.com/cvrkode/cvrkode-js). Ingen ændringer i kaldene.
+- **1.0.0** — Første udgave.
+
 ## Licens
 
 MIT. Udgivet af Rishah ApS, CVR 36455071, under navnet cvrkode. Spørgsmål: support@cvrkode.dk.

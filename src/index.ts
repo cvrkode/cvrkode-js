@@ -9,7 +9,7 @@
  * Nøglen hører hjemme på serveren. Send den aldrig ud til en browser eller en app.
  */
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.0.1';
 export const STANDARD_ADRESSE = 'https://cvrkode.dk';
 
 /** En virksomhed, P-enhed eller anden post i Erhvervsstyrelsens eget format. */

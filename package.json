@@ -1,6 +1,6 @@
 {
   "name": "cvrkode",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Klient til cvrkode: danske CVR-data (virksomheder, P-enheder, regnskaber, ejere, roller, ansatte og målgruppesøgning) gennem en enkel API.",
   "keywords": ["cvr", "cvr-nummer", "cvr-api", "virk", "erhvervsstyrelsen", "danmark", "denmark", "company-data", "virksomhedsdata"],
   "homepage": "https://cvrkode.dk",

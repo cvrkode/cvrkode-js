@@ -1,0 +1,29 @@
+{
+  "name": "cvrkode",
+  "version": "1.0.0",
+  "description": "Klient til cvrkode: danske CVR-data (virksomheder, P-enheder, regnskaber, ejere, roller, ansatte og målgruppesøgning) gennem en enkel API.",
+  "keywords": ["cvr", "cvr-nummer", "cvr-api", "virk", "erhvervsstyrelsen", "danmark", "denmark", "company-data", "virksomhedsdata"],
+  "homepage": "https://cvrkode.dk",
+  "bugs": { "email": "support@cvrkode.dk" },
+  "repository": { "type": "git", "url": "git+https://github.com/cvrkode/cvrkode-js.git" },
+  "license": "MIT",
+  "author": "Rishah ApS (cvrkode) <support@cvrkode.dk>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3"
+  }
+}
